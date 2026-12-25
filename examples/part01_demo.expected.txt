@@ -1,0 +1,26 @@
+== A plain request
+parent: Asha is 6 and has gone mad for space. Anything indoors, under half an hour?
+  step 1: find_activities(age=6, interest='space', max_minutes=30, setting='indoor') -> 3 found: Crater drop tray; Moon phases with a torch and a ball; Constellation peg boards
+tinker: Here are a few that fit:
+        - Crater drop tray (25 min): Drop pebbles into flour dusted with cocoa and compare the craters big and small stones make.
+        - Moon phases with a torch and a ball (20 min): In a dark room, walk a ball round a torch and watch the lit part grow and shrink.
+        - Constellation peg boards (30 min): Pin the stars of a few constellations and join them with yarn, counting the stars in each.
+
+== A bad argument
+parent: Something with plants for a six-year-old?
+  step 1: find_activities(age='six', interest='plants') -> error: TypeError: '<=' not supported between instances of 'int' and 'str'
+  step 2: find_activities(age=6, interest='plants') -> 2 found: Leaf rubbing collection; Bean in a jar
+tinker: Here are a few that fit:
+        - Leaf rubbing collection (30 min): Collect leaves on a walk and make rubbings, then sort them by shape.
+        - Bean in a jar (15 min): Grow a bean against the side of a jar and draw its roots and shoot every two days.
+
+== Nothing fits, and the model won't stop
+parent: My 9-year-old wants to build something with magnets.
+  step 1: find_activities(age=9, interest='magnets') -> 0 found
+  step 2: find_activities(age=9, interest='magnet') -> 0 found
+  step 3: find_activities(age=9, interest='magnetism') -> 0 found
+  step 4: find_activities(age=9, interest='magnet build') -> 0 found
+  step 5: find_activities(age=9, interest='magnets engineering') -> 0 found
+  step 6: find_activities(age=9, interest='magnet craft') -> 0 found
+stopped: hit the step limit after 6 tool calls, with no answer
+

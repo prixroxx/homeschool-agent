@@ -1,0 +1,540 @@
+{
+  "about": "A made-up catalogue of home activities for the Tinker series. Nothing here describes a real family.",
+  "activities": [
+    {
+      "id": "act-001",
+      "title": "Moon phases with a torch and a ball",
+      "min_age": 4,
+      "max_age": 8,
+      "minutes": 20,
+      "setting": "indoor",
+      "subjects": [
+        "astronomy",
+        "space"
+      ],
+      "tags": [
+        "moon",
+        "light",
+        "shadow"
+      ],
+      "materials": [
+        "torch",
+        "small ball on a stick"
+      ],
+      "summary": "In a dark room, walk a ball round a torch and watch the lit part grow and shrink."
+    },
+    {
+      "id": "act-002",
+      "title": "Paper plate solar system",
+      "min_age": 4,
+      "max_age": 7,
+      "minutes": 40,
+      "setting": "indoor",
+      "subjects": [
+        "astronomy",
+        "space",
+        "art"
+      ],
+      "tags": [
+        "planets",
+        "sun",
+        "scale"
+      ],
+      "materials": [
+        "paper plates",
+        "paints",
+        "string"
+      ],
+      "summary": "Paint the planets, hang them in order from the sun, and talk about which are rocky and which are gas."
+    },
+    {
+      "id": "act-003",
+      "title": "Crater drop tray",
+      "min_age": 3,
+      "max_age": 6,
+      "minutes": 25,
+      "setting": "either",
+      "subjects": [
+        "astronomy",
+        "space",
+        "physics"
+      ],
+      "tags": [
+        "moon",
+        "craters",
+        "impact"
+      ],
+      "materials": [
+        "tray of flour",
+        "cocoa powder",
+        "pebbles of different sizes"
+      ],
+      "summary": "Drop pebbles into flour dusted with cocoa and compare the craters big and small stones make."
+    },
+    {
+      "id": "act-004",
+      "title": "Constellation peg boards",
+      "min_age": 5,
+      "max_age": 9,
+      "minutes": 30,
+      "setting": "indoor",
+      "subjects": [
+        "astronomy",
+        "space",
+        "maths"
+      ],
+      "tags": [
+        "stars",
+        "patterns",
+        "counting"
+      ],
+      "materials": [
+        "cork board",
+        "push pins",
+        "yarn"
+      ],
+      "summary": "Pin the stars of a few constellations and join them with yarn, counting the stars in each."
+    },
+    {
+      "id": "act-005",
+      "title": "Shadow clock on the balcony",
+      "min_age": 5,
+      "max_age": 10,
+      "minutes": 30,
+      "setting": "outdoor",
+      "subjects": [
+        "astronomy",
+        "physics",
+        "maths"
+      ],
+      "tags": [
+        "sun",
+        "shadow",
+        "time"
+      ],
+      "materials": [
+        "stick",
+        "chalk or stones"
+      ],
+      "summary": "Mark a stick's shadow every hour and see how the sun moves across the sky."
+    },
+    {
+      "id": "act-006",
+      "title": "Fridge magnet hunt",
+      "min_age": 3,
+      "max_age": 6,
+      "minutes": 15,
+      "setting": "indoor",
+      "subjects": [
+        "physics"
+      ],
+      "tags": [
+        "magnets",
+        "sorting"
+      ],
+      "materials": [
+        "one strong magnet",
+        "a basket of small objects"
+      ],
+      "summary": "Guess which things a magnet will pick up, then test them and sort into two piles."
+    },
+    {
+      "id": "act-007",
+      "title": "Magnet maze",
+      "min_age": 4,
+      "max_age": 8,
+      "minutes": 30,
+      "setting": "indoor",
+      "subjects": [
+        "physics",
+        "engineering"
+      ],
+      "tags": [
+        "magnets",
+        "design"
+      ],
+      "materials": [
+        "paper plate",
+        "paper clip",
+        "magnet",
+        "marker"
+      ],
+      "summary": "Draw a maze on a plate and steer a paper clip through it with a magnet underneath."
+    },
+    {
+      "id": "act-008",
+      "title": "Bean in a jar",
+      "min_age": 3,
+      "max_age": 7,
+      "minutes": 15,
+      "setting": "indoor",
+      "subjects": [
+        "biology",
+        "plants"
+      ],
+      "tags": [
+        "seeds",
+        "growing",
+        "observation"
+      ],
+      "materials": [
+        "glass jar",
+        "kitchen towel",
+        "a few beans"
+      ],
+      "summary": "Grow a bean against the side of a jar and draw its roots and shoot every two days."
+    },
+    {
+      "id": "act-009",
+      "title": "Leaf rubbing collection",
+      "min_age": 3,
+      "max_age": 6,
+      "minutes": 30,
+      "setting": "outdoor",
+      "subjects": [
+        "biology",
+        "plants",
+        "art"
+      ],
+      "tags": [
+        "leaves",
+        "texture",
+        "nature walk"
+      ],
+      "materials": [
+        "paper",
+        "crayons"
+      ],
+      "summary": "Collect leaves on a walk and make rubbings, then sort them by shape."
+    },
+    {
+      "id": "act-010",
+      "title": "Minibeast safari",
+      "min_age": 4,
+      "max_age": 9,
+      "minutes": 40,
+      "setting": "outdoor",
+      "subjects": [
+        "biology",
+        "animals"
+      ],
+      "tags": [
+        "insects",
+        "observation",
+        "nature walk"
+      ],
+      "materials": [
+        "magnifying glass",
+        "notebook"
+      ],
+      "summary": "Look under stones and leaves for small creatures, draw them, and put everything back as you found it."
+    },
+    {
+      "id": "act-011",
+      "title": "Colour-changing red cabbage water",
+      "min_age": 5,
+      "max_age": 10,
+      "minutes": 30,
+      "setting": "indoor",
+      "subjects": [
+        "chemistry"
+      ],
+      "tags": [
+        "acids",
+        "bases",
+        "colour"
+      ],
+      "materials": [
+        "red cabbage water",
+        "lemon juice",
+        "baking soda",
+        "clear cups"
+      ],
+      "summary": "An adult makes cabbage water; the child adds lemon or baking soda and watches the colour change."
+    },
+    {
+      "id": "act-012",
+      "title": "Fizzing volcano",
+      "min_age": 4,
+      "max_age": 8,
+      "minutes": 20,
+      "setting": "either",
+      "subjects": [
+        "chemistry",
+        "earth science"
+      ],
+      "tags": [
+        "reactions",
+        "volcanoes"
+      ],
+      "materials": [
+        "baking soda",
+        "vinegar",
+        "a tray",
+        "a small bottle"
+      ],
+      "summary": "Make a baking soda and vinegar eruption on a tray and talk about what the bubbles are."
+    },
+    {
+      "id": "act-013",
+      "title": "Sink or float boats",
+      "min_age": 3,
+      "max_age": 6,
+      "minutes": 25,
+      "setting": "either",
+      "subjects": [
+        "physics"
+      ],
+      "tags": [
+        "water",
+        "floating",
+        "prediction"
+      ],
+      "materials": [
+        "tub of water",
+        "foil",
+        "coins"
+      ],
+      "summary": "Fold foil boats and see how many coins each holds before it sinks."
+    },
+    {
+      "id": "act-014",
+      "title": "Periodic table snap",
+      "min_age": 6,
+      "max_age": 10,
+      "minutes": 20,
+      "setting": "indoor",
+      "subjects": [
+        "chemistry"
+      ],
+      "tags": [
+        "elements",
+        "cards",
+        "game"
+      ],
+      "materials": [
+        "printed element cards"
+      ],
+      "summary": "A snap game with element cards: match by group, or by solid, liquid and gas."
+    },
+    {
+      "id": "act-015",
+      "title": "Shape hunt around the house",
+      "min_age": 3,
+      "max_age": 5,
+      "minutes": 15,
+      "setting": "indoor",
+      "subjects": [
+        "maths"
+      ],
+      "tags": [
+        "shapes",
+        "geometry",
+        "counting"
+      ],
+      "materials": [
+        "a checklist with pictures"
+      ],
+      "summary": "Find circles, squares and triangles around the house and tick them off."
+    },
+    {
+      "id": "act-016",
+      "title": "Shadow puzzle with printed pieces",
+      "min_age": 4,
+      "max_age": 8,
+      "minutes": 30,
+      "setting": "indoor",
+      "subjects": [
+        "maths",
+        "physics",
+        "3d printing"
+      ],
+      "tags": [
+        "shadow",
+        "light",
+        "spatial reasoning"
+      ],
+      "materials": [
+        "torch",
+        "3D-printed puzzle pieces or wooden blocks"
+      ],
+      "summary": "Arrange pieces so their shadow on the wall matches a picture card."
+    },
+    {
+      "id": "act-017",
+      "title": "Rangoli dot patterns",
+      "min_age": 4,
+      "max_age": 9,
+      "minutes": 30,
+      "setting": "either",
+      "subjects": [
+        "maths",
+        "art"
+      ],
+      "tags": [
+        "symmetry",
+        "patterns",
+        "counting"
+      ],
+      "materials": [
+        "chalk or coloured rice",
+        "a dot grid"
+      ],
+      "summary": "Draw rangoli on a dot grid and look for lines of symmetry."
+    },
+    {
+      "id": "act-018",
+      "title": "Kitchen measuring race",
+      "min_age": 5,
+      "max_age": 8,
+      "minutes": 25,
+      "setting": "indoor",
+      "subjects": [
+        "maths"
+      ],
+      "tags": [
+        "measuring",
+        "volume",
+        "cooking"
+      ],
+      "materials": [
+        "measuring cups",
+        "rice",
+        "bowls"
+      ],
+      "summary": "How many small cups fill a big one? Guess first, then measure with rice."
+    },
+    {
+      "id": "act-019",
+      "title": "Number line hopscotch",
+      "min_age": 4,
+      "max_age": 7,
+      "minutes": 20,
+      "setting": "outdoor",
+      "subjects": [
+        "maths",
+        "movement"
+      ],
+      "tags": [
+        "counting",
+        "addition"
+      ],
+      "materials": [
+        "chalk"
+      ],
+      "summary": "Chalk a number line and hop the answers to simple sums."
+    },
+    {
+      "id": "act-020",
+      "title": "Rhythm with pots and pans",
+      "min_age": 3,
+      "max_age": 6,
+      "minutes": 15,
+      "setting": "indoor",
+      "subjects": [
+        "music"
+      ],
+      "tags": [
+        "rhythm",
+        "counting"
+      ],
+      "materials": [
+        "pots",
+        "wooden spoons"
+      ],
+      "summary": "Copy simple rhythms, then make up a pattern for someone else to copy."
+    },
+    {
+      "id": "act-021",
+      "title": "Weather diary",
+      "min_age": 5,
+      "max_age": 10,
+      "minutes": 10,
+      "setting": "either",
+      "subjects": [
+        "earth science"
+      ],
+      "tags": [
+        "weather",
+        "observation",
+        "journal"
+      ],
+      "materials": [
+        "notebook",
+        "a cup for rain"
+      ],
+      "summary": "Each day, draw the sky and note rain, wind and temperature for a week."
+    },
+    {
+      "id": "act-022",
+      "title": "Build a bird feeder",
+      "min_age": 5,
+      "max_age": 10,
+      "minutes": 45,
+      "setting": "outdoor",
+      "subjects": [
+        "biology",
+        "animals",
+        "engineering"
+      ],
+      "tags": [
+        "birds",
+        "building"
+      ],
+      "materials": [
+        "plastic bottle",
+        "wooden spoons",
+        "bird seed",
+        "string"
+      ],
+      "summary": "An adult cuts the bottle; the child builds and fills it, then keeps a tally of visiting birds."
+    },
+    {
+      "id": "act-023",
+      "title": "Star story night",
+      "min_age": 4,
+      "max_age": 10,
+      "minutes": 30,
+      "setting": "outdoor",
+      "subjects": [
+        "astronomy",
+        "space",
+        "stories"
+      ],
+      "tags": [
+        "stars",
+        "moon",
+        "stories"
+      ],
+      "materials": [
+        "a blanket",
+        "a clear night"
+      ],
+      "summary": "Lie out on a clear evening, find the moon and bright stars, and make up stories about them."
+    },
+    {
+      "id": "act-024",
+      "title": "Layered density jar",
+      "min_age": 6,
+      "max_age": 10,
+      "minutes": 25,
+      "setting": "indoor",
+      "subjects": [
+        "chemistry",
+        "physics"
+      ],
+      "tags": [
+        "liquids",
+        "density"
+      ],
+      "materials": [
+        "honey",
+        "dish soap",
+        "water",
+        "oil",
+        "tall glass"
+      ],
+      "summary": "Pour liquids slowly into a glass and see them stack by how heavy they are."
+    }
+  ]
+}
