@@ -8,7 +8,7 @@ tinker: Here are a few that fit:
 
 == A bad argument
 parent: Something with plants for a six-year-old?
-  step 1: find_activities(age='six', interest='plants') -> error: TypeError: '<=' not supported between instances of 'int' and 'str'
+  step 1: find_activities(age='six', interest='plants') -> error: age must be a whole number, like 6; you sent "six" (age: The child's age in years.)
   step 2: find_activities(age=6, interest='plants') -> 2 found: Leaf rubbing collection; Bean in a jar
 tinker: Here are a few that fit:
         - Leaf rubbing collection (30 min): Collect leaves on a walk and make rubbings, then sort them by shape.

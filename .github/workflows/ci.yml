@@ -20,5 +20,8 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - run: python -m pip install -e ".[dev]"
       - run: python -m pytest
-      - name: Demo still prints what the post shows
-        run: python examples/part01_demo.py > /tmp/demo.txt && diff -u examples/part01_demo.expected.txt /tmp/demo.txt
+      - name: Demos still print what the posts show
+        run: |
+          for part in part01 part02; do
+            python examples/${part}_demo.py > /tmp/${part}.txt && diff -u examples/${part}_demo.expected.txt /tmp/${part}.txt
+          done

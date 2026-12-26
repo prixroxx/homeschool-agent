@@ -1,0 +1,254 @@
+{
+  "about": "A made-up shared library of a made-up homeschool co-op, for the Tinker series. No real family, child or address appears here.",
+  "items": [
+    {
+      "id": "lib-001",
+      "title": "Volcanoes and the Ground That Moves",
+      "kind": "book",
+      "min_age": 6,
+      "max_age": 10,
+      "subjects": [
+        "earth science",
+        "volcanoes"
+      ],
+      "owner": "fam-iyer",
+      "status": "available",
+      "due_back": null,
+      "description": "A picture book about lava, ash and why the ground is warm deep down."
+    },
+    {
+      "id": "lib-002",
+      "title": "Erupting volcano kit (baking soda and vinegar)",
+      "kind": "kit",
+      "min_age": 5,
+      "max_age": 10,
+      "subjects": [
+        "chemistry",
+        "volcanoes"
+      ],
+      "owner": "fam-menon",
+      "status": "on_loan",
+      "due_back": "2027-01-24",
+      "description": "A plaster cone, food colouring and a tray. Refill the soda yourself."
+    },
+    {
+      "id": "lib-003",
+      "title": "3D-printed tectonic plates puzzle",
+      "kind": "printed-toy",
+      "min_age": 7,
+      "max_age": 12,
+      "subjects": [
+        "earth science",
+        "geography"
+      ],
+      "owner": "fam-sharma",
+      "status": "available",
+      "due_back": null,
+      "description": "Twelve interlocking plates that show where earthquakes and volcanoes happen."
+    },
+    {
+      "id": "lib-004",
+      "title": "Magnetic marble run",
+      "kind": "kit",
+      "min_age": 6,
+      "max_age": 12,
+      "subjects": [
+        "physics",
+        "magnets",
+        "engineering"
+      ],
+      "owner": "fam-dsouza",
+      "status": "available",
+      "due_back": null,
+      "description": "Wall tiles with magnets on the back; build a run on the fridge."
+    },
+    {
+      "id": "lib-005",
+      "title": "The Night Sky for Small Astronomers",
+      "kind": "book",
+      "min_age": 4,
+      "max_age": 8,
+      "subjects": [
+        "astronomy",
+        "space"
+      ],
+      "owner": "fam-iyer",
+      "status": "available",
+      "due_back": null,
+      "description": "Constellations, the Moon and planets, one double page each."
+    },
+    {
+      "id": "lib-006",
+      "title": "Planisphere (star wheel), 13 degrees north",
+      "kind": "kit",
+      "min_age": 8,
+      "max_age": 14,
+      "subjects": [
+        "astronomy",
+        "space"
+      ],
+      "owner": "fam-rao",
+      "status": "on_loan",
+      "due_back": "2027-01-18",
+      "description": "Turn the wheel to the date and time to see which stars are up."
+    },
+    {
+      "id": "lib-007",
+      "title": "3D-printed Moon with craters",
+      "kind": "printed-toy",
+      "min_age": 4,
+      "max_age": 10,
+      "subjects": [
+        "astronomy",
+        "space"
+      ],
+      "owner": "fam-sharma",
+      "status": "available",
+      "due_back": null,
+      "description": "A palm-sized Moon printed from a height map, with the big craters labelled underneath."
+    },
+    {
+      "id": "lib-008",
+      "title": "Seed sprouting jars (set of 4)",
+      "kind": "kit",
+      "min_age": 4,
+      "max_age": 9,
+      "subjects": [
+        "biology",
+        "plants"
+      ],
+      "owner": "fam-menon",
+      "status": "available",
+      "due_back": null,
+      "description": "Glass jars with mesh lids and a chart for drawing what grows."
+    },
+    {
+      "id": "lib-009",
+      "title": "Pocket microscope, 60x",
+      "kind": "kit",
+      "min_age": 6,
+      "max_age": 14,
+      "subjects": [
+        "biology",
+        "science"
+      ],
+      "owner": "fam-rao",
+      "status": "available",
+      "due_back": null,
+      "description": "Clips onto a phone. Comes with five blank slides."
+    },
+    {
+      "id": "lib-010",
+      "title": "Counting with Rangoli",
+      "kind": "book",
+      "min_age": 3,
+      "max_age": 6,
+      "subjects": [
+        "maths",
+        "art"
+      ],
+      "owner": "fam-dsouza",
+      "status": "available",
+      "due_back": null,
+      "description": "Dot-grid patterns that teach counting, symmetry and doubling."
+    },
+    {
+      "id": "lib-011",
+      "title": "3D-printed gear train set",
+      "kind": "printed-toy",
+      "min_age": 6,
+      "max_age": 12,
+      "subjects": [
+        "engineering",
+        "physics"
+      ],
+      "owner": "fam-sharma",
+      "status": "on_loan",
+      "due_back": "2027-02-02",
+      "description": "Twenty gears on a pegboard. Count the teeth, predict which way the last one turns."
+    },
+    {
+      "id": "lib-012",
+      "title": "Periodic table cards",
+      "kind": "game",
+      "min_age": 8,
+      "max_age": 14,
+      "subjects": [
+        "chemistry"
+      ],
+      "owner": "fam-iyer",
+      "status": "available",
+      "due_back": null,
+      "description": "118 cards for sorting, snap and a trading game."
+    },
+    {
+      "id": "lib-013",
+      "title": "Tangram sets (2)",
+      "kind": "game",
+      "min_age": 4,
+      "max_age": 10,
+      "subjects": [
+        "maths",
+        "geometry"
+      ],
+      "owner": "fam-rao",
+      "status": "available",
+      "due_back": null,
+      "description": "Two wooden sets and a booklet of 60 shapes."
+    },
+    {
+      "id": "lib-014",
+      "title": "The Big Book of Bugs",
+      "kind": "book",
+      "min_age": 5,
+      "max_age": 9,
+      "subjects": [
+        "biology",
+        "insects"
+      ],
+      "owner": "fam-menon",
+      "status": "available",
+      "due_back": null,
+      "description": "Life-size drawings of common garden insects."
+    },
+    {
+      "id": "lib-015",
+      "title": "Snap circuits starter",
+      "kind": "kit",
+      "min_age": 8,
+      "max_age": 14,
+      "subjects": [
+        "physics",
+        "electricity",
+        "engineering"
+      ],
+      "owner": "fam-dsouza",
+      "status": "on_loan",
+      "due_back": "2027-01-21",
+      "description": "Press-stud parts for 100 simple circuits. One buzzer is broken."
+    },
+    {
+      "id": "lib-016",
+      "title": "3D-printed shadow puzzle",
+      "kind": "printed-toy",
+      "min_age": 4,
+      "max_age": 8,
+      "subjects": [
+        "maths",
+        "geometry",
+        "light"
+      ],
+      "owner": "fam-sharma",
+      "status": "available",
+      "due_back": null,
+      "description": "Arrange the pieces so a torch casts the shape on the card."
+    }
+  ],
+  "families": {
+    "fam-iyer": "the Iyers",
+    "fam-menon": "the Menons",
+    "fam-sharma": "the Sharmas",
+    "fam-dsouza": "the D'Souzas",
+    "fam-rao": "the Raos"
+  }
+}

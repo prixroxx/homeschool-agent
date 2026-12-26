@@ -75,4 +75,6 @@ find_activities_tool = Tool(
         "additionalProperties": False,
     },
     fn=find_activities,
+    timeout_s=5,
+    idempotent=True,
 )

@@ -7,6 +7,9 @@ thing every time.
 1. A plain request: one search, one answer built from what the search returned.
 2. A bad argument: the tool fails, the model reads the error and tries again.
 3. The failure of the week: nothing fits, and the model keeps searching. The step limit stops it.
+
+Since part 2, the bad argument is caught by the tool registry's schema check, so run 2 prints a plain
+"age must be a whole number" instead of part 1's TypeError. `git checkout part-01` for the original.
 """
 from __future__ import annotations
 
@@ -80,7 +83,7 @@ def show(title: str, task: str, result: Result) -> None:
             titles = [a["title"] for a in step.result]
             out = f"{len(titles)} found" + (f": {'; '.join(titles)}" if titles else "")
         else:
-            out = f"error: {step.result}"
+            out = f"error: {step.result['message']}"
         print(f"  step {i}: {step.call.name}({args}) -> {out}")
     if result.stopped == "answered":
         print("tinker: " + result.answer.replace("\n", "\n        "))
@@ -92,7 +95,7 @@ def show(title: str, task: str, result: Result) -> None:
 def as_json(title: str, task: str, result: Result) -> dict:
     return {"title": title, "task": task, "stopped": result.stopped, "answer": result.answer,
             "steps": [{"call": s.call.as_dict(), "ok": s.ok,
-                       "result": [a["title"] for a in s.result] if s.ok else s.result} for s in result.steps]}
+                       "result": [a["title"] for a in s.result] if s.ok else s.result["message"]} for s in result.steps]}
 
 
 def main() -> None:

@@ -67,8 +67,9 @@ def test_an_unknown_tool_becomes_an_error_the_model_can_read():
     result = run(model, [echo_tool()], "task")
     assert result.stopped == "answered"
     assert not result.steps[0].ok
-    content = json.loads(tool_messages(model.requests[1])[0]["content"])
-    assert "no tool called 'search_web'" in content["error"] and "echo" in content["error"]
+    error = json.loads(tool_messages(model.requests[1])[0]["content"])["error"]
+    assert error["code"] == "unknown_tool"
+    assert "no tool called 'search_web'" in error["message"] and "echo" in error["message"]
 
 
 def test_a_tool_that_raises_becomes_an_error_and_the_loop_goes_on():
@@ -77,14 +78,17 @@ def test_a_tool_that_raises_becomes_an_error_and_the_loop_goes_on():
 
     model = FakeModel([Reply(tool_calls=(call(name="broken"),)), Reply("I couldn't search just now.")])
     result = run(model, [Tool("broken", "", {}, broken)], "task")
-    assert result.steps[0].result == "ValueError: catalogue is offline"
+    assert result.steps[0].result["code"] == "crashed"
+    assert "ValueError: catalogue is offline" in result.steps[0].result["message"]
     assert result.answer == "I couldn't search just now."
 
 
 def test_wrong_arguments_become_an_error_too():
     model = FakeModel([Reply(tool_calls=(call(txt="typo"),)), Reply("ok")])
     result = run(model, [echo_tool()], "task")
-    assert not result.steps[0].ok and result.steps[0].result.startswith("TypeError")
+    step = result.steps[0]
+    assert not step.ok and step.result["code"] == "bad_arguments"
+    assert "missing required argument 'text'" in step.result["message"]
 
 
 def test_the_step_limit_stops_a_model_that_never_finishes():

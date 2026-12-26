@@ -1,0 +1,59 @@
+{
+  "_about": "A made-up reply in the shape Open Library's search API docs show (openlibrary.org/dev/docs/api/search, read 2026-12-26). The titles, authors and keys are invented; no real record is quoted.",
+  "numFound": 214,
+  "start": 0,
+  "numFoundExact": true,
+  "docs": [
+    {
+      "key": "/works/OLFAKE1W",
+      "title": "Mountains That Breathe Fire",
+      "author_name": [
+        "Mira Example"
+      ],
+      "first_publish_year": 2014,
+      "number_of_pages_median": 32,
+      "subject": [
+        "Volcanoes",
+        "Juvenile literature",
+        "Earth sciences"
+      ]
+    },
+    {
+      "key": "/works/OLFAKE2W",
+      "title": "What's Under the Crust?",
+      "author_name": [
+        "Tomas Sample",
+        "Lee Placeholder"
+      ],
+      "first_publish_year": 2019,
+      "number_of_pages_median": 48,
+      "subject": [
+        "Geology",
+        "Volcanoes",
+        "Juvenile literature"
+      ]
+    },
+    {
+      "key": "/works/OLFAKE3W",
+      "title": "A Day on a Volcano Island",
+      "author_name": [
+        "Priya Fictional"
+      ],
+      "first_publish_year": 2008,
+      "subject": [
+        "Islands",
+        "Volcanoes",
+        "Picture books"
+      ]
+    },
+    {
+      "key": "/works/OLFAKE4W",
+      "title": "Lava, Ash and Rock",
+      "first_publish_year": 2021,
+      "number_of_pages_median": 24
+    },
+    {
+      "key": "/works/OLFAKE5W"
+    }
+  ]
+}

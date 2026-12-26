@@ -1,0 +1,177 @@
+{
+  "about": "Made-up co-op meetups for the Tinker series. Places are made-up areas, never addresses.",
+  "events": [
+    {
+      "id": "evt-001",
+      "title": "Rock and fossil swap",
+      "date": "2027-01-16",
+      "start": "10:00",
+      "minutes": 90,
+      "area": "Neem Tree Park",
+      "min_age": 4,
+      "max_age": 12,
+      "topics": [
+        "earth science",
+        "geology",
+        "swap"
+      ],
+      "spaces_left": 12,
+      "cost": "free",
+      "host": "fam-iyer"
+    },
+    {
+      "id": "evt-002",
+      "title": "Build a cardboard volcano",
+      "date": "2027-01-16",
+      "start": "15:30",
+      "minutes": 60,
+      "area": "Ward 9 community hall",
+      "min_age": 5,
+      "max_age": 9,
+      "topics": [
+        "earth science",
+        "volcanoes",
+        "craft"
+      ],
+      "spaces_left": 0,
+      "cost": "₹100 for materials",
+      "host": "fam-menon"
+    },
+    {
+      "id": "evt-003",
+      "title": "Saturday maths circle",
+      "date": "2027-01-16",
+      "start": "11:00",
+      "minutes": 60,
+      "area": "Lakeside library",
+      "min_age": 7,
+      "max_age": 11,
+      "topics": [
+        "maths",
+        "puzzles"
+      ],
+      "spaces_left": 5,
+      "cost": "free",
+      "host": "fam-rao"
+    },
+    {
+      "id": "evt-004",
+      "title": "Night sky walk",
+      "date": "2027-01-17",
+      "start": "19:00",
+      "minutes": 75,
+      "area": "Hill View playground",
+      "min_age": 5,
+      "max_age": 14,
+      "topics": [
+        "astronomy",
+        "space"
+      ],
+      "spaces_left": 20,
+      "cost": "free",
+      "host": "fam-dsouza"
+    },
+    {
+      "id": "evt-005",
+      "title": "Gear train workshop",
+      "date": "2027-01-23",
+      "start": "10:30",
+      "minutes": 90,
+      "area": "Ward 9 community hall",
+      "min_age": 7,
+      "max_age": 12,
+      "topics": [
+        "engineering",
+        "3d printing"
+      ],
+      "spaces_left": 6,
+      "cost": "free",
+      "host": "fam-sharma"
+    },
+    {
+      "id": "evt-006",
+      "title": "Toddler sensory play morning",
+      "date": "2027-01-20",
+      "start": "10:00",
+      "minutes": 60,
+      "area": "Neem Tree Park",
+      "min_age": 2,
+      "max_age": 4,
+      "topics": [
+        "play",
+        "sensory"
+      ],
+      "spaces_left": 8,
+      "cost": "free",
+      "host": "fam-menon"
+    },
+    {
+      "id": "evt-007",
+      "title": "Bug hunt and drawing",
+      "date": "2027-01-24",
+      "start": "08:30",
+      "minutes": 90,
+      "area": "Lakeside garden",
+      "min_age": 4,
+      "max_age": 9,
+      "topics": [
+        "biology",
+        "insects",
+        "nature"
+      ],
+      "spaces_left": 15,
+      "cost": "free",
+      "host": "fam-iyer"
+    },
+    {
+      "id": "evt-008",
+      "title": "Kitchen chemistry: red cabbage indicator",
+      "date": "2027-01-30",
+      "start": "11:00",
+      "minutes": 60,
+      "area": "Ward 9 community hall",
+      "min_age": 6,
+      "max_age": 11,
+      "topics": [
+        "chemistry"
+      ],
+      "spaces_left": 4,
+      "cost": "₹50 for materials",
+      "host": "fam-rao"
+    },
+    {
+      "id": "evt-009",
+      "title": "Board game afternoon",
+      "date": "2027-01-31",
+      "start": "15:00",
+      "minutes": 120,
+      "area": "Lakeside library",
+      "min_age": 5,
+      "max_age": 14,
+      "topics": [
+        "games",
+        "social"
+      ],
+      "spaces_left": 25,
+      "cost": "free",
+      "host": "fam-dsouza"
+    },
+    {
+      "id": "evt-010",
+      "title": "Pottery for small hands",
+      "date": "2027-02-06",
+      "start": "10:00",
+      "minutes": 90,
+      "area": "Clay studio, Ward 4",
+      "min_age": 5,
+      "max_age": 10,
+      "topics": [
+        "art",
+        "craft"
+      ],
+      "spaces_left": 3,
+      "cost": "₹300",
+      "host": "fam-sharma"
+    }
+  ]
+}
